@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ошибка</title>
+</head>
+<body>
+    <h1>Ошибка</h1>
+    <p><?= $errorMessage ?></p>
+</body>
+</html>
